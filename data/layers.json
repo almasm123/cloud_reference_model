@@ -1,0 +1,42 @@
+{
+  "IaaS": {
+    "description": "IaaS provides infrastructure like servers, storage, and networks as a service.",
+    "examples": ["AWS EC2", "Google Compute Engine"],
+    "sdg9_link": "Supports industries by giving cheap and scalable infrastructure for innovation."
+  },
+  "PaaS": {
+    "description": "PaaS provides a platform to build and deploy applications without worrying about infrastructure.",
+    "examples": ["Google App Engine", "Microsoft Azure App Service"],
+    "sdg9_link": "Allows startups and industries to innovate faster with ready-to-use tools."
+  },
+  "SaaS": {
+    "description": "SaaS provides ready-to-use software applications accessible over the internet.",
+    "examples": ["Gmail", "Zoom", "Google Docs"],
+    "sdg9_link": "Supports digital transformation and industrial efficiency."
+  },
+  "Cloud Consumer": {
+    "description": "The user of cloud services.",
+    "examples": ["Individuals, Companies, Developers"],
+    "sdg9_link": "Consumes cloud services to build innovative solutions."
+  },
+  "Cloud Provider": {
+    "description": "The company providing cloud services.",
+    "examples": ["AWS, Google Cloud, Microsoft Azure"],
+    "sdg9_link": "Provides infrastructure and platforms for industries."
+  },
+  "Cloud Broker": {
+    "description": "Connects consumers with providers and helps manage services.",
+    "examples": ["Service Integrators, Consultants"],
+    "sdg9_link": "Enables industries to choose the best cloud services efficiently."
+  },
+  "Cloud Carrier": {
+    "description": "Delivers cloud services to consumers (networks, internet).",
+    "examples": ["ISPs, Telecom companies"],
+    "sdg9_link": "Ensures smooth and reliable digital infrastructure."
+  },
+  "Cloud Auditor": {
+    "description": "Checks cloud services for security, compliance, and performance.",
+    "examples": ["Audit firms, Security specialists"],
+    "sdg9_link": "Ensures trustworthy and reliable infrastructure for industries."
+  }
+}
